@@ -6,3 +6,6 @@ assets/libras-bonus*-800.webp
 
 # materiais internos (criativos de anúncios)
 Criativos/
+
+.vercel
+.env*
