@@ -624,7 +624,7 @@ footer{background:var(--navy-950);color:rgba(255,255,255,.45);font-size:13px;tex
         </ul>
         <div class="pricebox">
           <small>Pagamento único</small>
-          <div class="val"><sup>R$</sup>14<span class="c">,90</span></div>
+          <div class="val"><sup>R$</sup>10<span class="c">,00</span></div>
           <div class="meta">Acesso vitalício · 7 dias de garantia</div>
           <a class="btn btn-ghost" href="#" data-plan="basico" id="btnBasico">Quero o Plano Básico</a>
         </div>
@@ -652,7 +652,7 @@ footer{background:var(--navy-950);color:rgba(255,255,255,.45);font-size:13px;tex
         </ul>
         <div class="pricebox">
           <small>Hoje, pagamento único</small>
-          <div class="val"><sup>R$</sup>27<span class="c">,90</span></div>
+          <div class="val"><sup>R$</sup>19<span class="c">,90</span></div>
           <div class="meta">Acesso vitalício · 7 dias de garantia</div>
           <a class="btn checkout" href="#" data-plan="premium">SIM! QUERO O PLANO PREMIUM <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           <div class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Compra 100% segura. Seus dados estão protegidos.</div>
@@ -750,21 +750,21 @@ footer{background:var(--navy-950);color:rgba(255,255,255,.45);font-size:13px;tex
     <button class="up-x" type="button" aria-label="Fechar" data-close>×</button>
     <div class="up-head">
       <span class="up-alert">⚡ Oferta única · só nesta tela</span>
-      <h3 id="upTitle">Espera! Leve o <em>Premium</em> por só R$ 5 a mais</h3>
-      <p>Em vez de R$ 14,90 no Básico, leve o acesso completo com todos os bônus por um preço especial.</p>
+      <h3 id="upTitle">Espera! Leve o <em>Premium</em> por só R$ 4,90 a mais</h3>
+      <p>Em vez de R$ 10,00 no Básico, leve o acesso completo com todos os bônus por um preço especial.</p>
       <img src="assets/libras-premium-200.webp" alt="Plano Premium com os 4 bônus" width="1200" height="800">
     </div>
     <div class="up-body">
-      <div class="up-price"><s>R$ 27,90</s><div class="val"><sup>R$</sup>19<span class="c">,90</span></div></div>
-      <div class="up-save">Você economiza <b>R$ 8,00</b> sobre o preço do Premium</div>
+      <div class="up-price"><s>R$ 19,90</s><div class="val"><sup>R$</sup>14<span class="c">,90</span></div></div>
+      <div class="up-save">Você economiza <b>R$ 5,00</b> sobre o preço do Premium</div>
       <ul class="olist">
         <li><span><b>Tudo do Plano Básico</b> (+200 mapas, acesso vitalício)</span></li>
         <li><span><b>Os 4 bônus exclusivos</b> (Cartaz, Atendimento, Expressões e Plano de Estudos)</span></li>
         <li><span><b>Glossário Visual</b> + <b>Guia de TCC</b> + <b>Kit Revisão Rápida</b></span></li>
         <li><span><b>Flashcards de Sinais</b> para memorizar o vocabulário</span></li>
       </ul>
-      <a class="btn checkout" href="#" data-plan="upsell">SIM! QUERO O PREMIUM POR R$ 19,90</a>
-      <a class="up-no checkout" href="#" data-plan="basico" id="upNo">Não, obrigado. Quero só o Plano Básico de R$ 14,90</a>
+      <a class="btn checkout" href="#" data-plan="upsell">SIM! QUERO O PREMIUM POR R$ 14,90</a>
+      <a class="up-no checkout" href="#" data-plan="basico" id="upNo">Não, obrigado. Quero só o Plano Básico de R$ 10,00</a>
     </div>
   </div>
 </div>
@@ -772,9 +772,9 @@ footer{background:var(--navy-950);color:rgba(255,255,255,.45);font-size:13px;tex
 <script>
 /* ===== LINKS DE CHECKOUT — cole aqui os links de cada oferta ===== */
 var CHECKOUT={
-  basico :'https://pay.seguruspagamentos.com.br/checkout/LUHSO3',   // Plano Básico R$ 14,90
-  premium:'https://pay.seguruspagamentos.com.br/checkout/1W1DC6',  // Plano Premium R$ 27,90
-  upsell :'https://pay.seguruspagamentos.com.br/checkout/WW4NN1'   // Premium do pop-up R$ 19,90
+  basico :'https://pay.seguruspagamentos.com.br/checkout/0C3PG0',   // Plano Básico R$ 10,00
+  premium:'https://pay.seguruspagamentos.com.br/checkout/1W1DC6',  // Plano Premium R$ 19,90
+  upsell :'https://pay.seguruspagamentos.com.br/checkout/65OFK2'   // Premium do pop-up R$ 14,90
 };
 (function(){
   /* ----- data ----- */
@@ -881,9 +881,9 @@ var CHECKOUT={
 
   /* ----- planos + upsell ----- */
   var PLANS={
-    basico:{url:CHECKOUT.basico,value:14.90},
-    premium:{url:CHECKOUT.premium,value:27.90},
-    upsell:{url:CHECKOUT.upsell,value:19.90}
+    basico:{url:CHECKOUT.basico,value:10.00},
+    premium:{url:CHECKOUT.premium,value:19.90},
+    upsell:{url:CHECKOUT.upsell,value:14.90}
   };
   document.querySelectorAll('[data-plan]').forEach(function(a){a.href=PLANS[a.dataset.plan].url});
   function track(plan){if(window.fbq)fbq('track','InitiateCheckout',{value:PLANS[plan].value,currency:'BRL',content_name:'Libras '+plan})}
